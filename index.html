@@ -135,6 +135,7 @@
   .status.live{background:rgba(62,224,143,.15);color:var(--green)} .status.live .dot{background:var(--green);animation:pulse 1.6s infinite}
   .status.beta{background:rgba(255,194,74,.16);color:var(--amber)} .status.beta .dot{background:var(--amber)}
   .status.dev{background:rgba(90,168,255,.16);color:var(--blue)} .status.dev .dot{background:var(--blue)}
+  .status.local{background:rgba(124,108,255,.18);color:var(--accent2)} .status.local .dot{background:var(--accent2)}
   @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(62,224,143,.6)}70%{box-shadow:0 0 0 7px rgba(62,224,143,0)}100%{box-shadow:0 0 0 0 transparent}}
   @keyframes pop{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:scale(1)}}
 
@@ -182,6 +183,9 @@ const APPS = [
   { cat:"Productivity", name:"Study Tracker", status:"live",
     url:"https://mahdeensam.github.io/studytracker/",
     desc:"Track study sessions, courses, GPA goals, and learning progress.", g1:"#7c6cff", g2:"#36d6e7" },
+  { cat:"Productivity", name:"Sameer's iMessage", status:"local",
+    url:"http://127.0.0.1:8787",
+    desc:"Your Mac's Messages inbox \u2014 live texts, attachments, reactions and replies. Runs only on this computer: open Messages Inbox.app first.", g1:"#8b6cff", g2:"#ff5ca0" },
   { cat:"Productivity", name:"To-Do", status:"live",
     url:"https://mahdeensam.github.io/todo/",
     desc:"Daily task management with priorities and deadlines.", g1:"#ff6fae", g2:"#7c6cff" },
@@ -215,7 +219,7 @@ const APPS = [
     desc:"300 portfolio management terms as swipeable flashcards, every answer in plain English.", g1:"#36d6e7", g2:"#5aa8ff" },
 ];
 
-const STATUS_LABEL = { live:"Live", beta:"Beta", dev:"In Development" };
+const STATUS_LABEL = { live:"Live", beta:"Beta", dev:"In Development", local:"This Mac" };
 const CAT_ORDER = ["Productivity","Career","Finance","Data & Automation","Study"];
 let activeCat = "all";
 
